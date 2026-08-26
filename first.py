@@ -1,8 +1,8 @@
 # print("Hello world")
 
-name = "Shivam"
-age = 29
-experience = 7.11
+name = "John Wick"
+age = 35
+experience = 15
 is_married = True
 
 # print(name, age, experience, is_married)
@@ -12,7 +12,7 @@ is_married = True
 
 # print("My name is " + "Shivam")
 
-"""
-name = "Shivam"
+
+name = "Jason"
 print(f"My name is {name}")
-"""
+
